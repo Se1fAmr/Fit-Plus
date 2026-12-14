@@ -28,7 +28,7 @@ FIT+ combines an upper-arm wearable device with companion applications. The devi
 
 - **Heart Rate**
 - **Blood Oxygen (SpO₂)**
-- **Body Temperature**
+- **Skin Temperature**
 
 The collected readings are presented through a connected software experience, supporting personal tracking as well as group monitoring by authorized care staff or coaches.
 
@@ -42,7 +42,7 @@ The collected readings are presented through a connected software experience, su
 
 ## Key Features
 
-- **Multi-Indicator Monitoring** — brings heart rate, blood oxygen, and body temperature tracking together.
+- **Multi-Indicator Monitoring** — brings heart rate, blood oxygen, and skin temperature tracking together.
 - **Upper-Arm Wearable Design** — designed to be worn comfortably on the upper arm.
 - **Personal Health Tracking** — gives individuals a way to review their readings.
 - **Multi-User Monitoring** — supports organized monitoring for groups in settings such as sports teams and care environments.
